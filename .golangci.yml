@@ -339,6 +339,12 @@ linters:
         # https://github.com/godoc-lint/godoc-lint?tab=readme-ov-file#require-stdlib-doclink
         - require-stdlib-doclink
 
+    gomoddirectives:
+      # List of allowed `replace` directives.
+      # Default: []
+      replace-allow-list:
+        - github.com/gocql/gocql
+
     gosec:
       # To specify a set of rules to explicitly exclude.
       # Available rules: https://github.com/securego/gosec#available-rules
